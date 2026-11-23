@@ -63,8 +63,8 @@
 
 Открыт к задачам:
 
-- **Telegram:** [@af_aleksandr](https://t.me/af_aleksandr)
-- **Почта:** dl.rassylok@yandex.ru
+- **Telegram:** [@fedyashev_ag](https://t.me/fedyashev_ag)
+- **Почта:** fedyashev.ag@ya.ru
 
 <div align="center">
 
