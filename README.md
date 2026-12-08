@@ -13,7 +13,7 @@
 
 ## 👤 Обо мне
 
-Мне нравится превращать идеи в работающие цифровые продукты. Создаю сайты, Telegram-боты, приложения, тесты и тренажёры — от задумки до готового результата.
+Мне нравится превращать идеи в работающие цифровые продукты. От лендингов до внутренних систем учёта. Создаю сайты, Telegram-боты, приложения, тесты и тренажёры – от задумки до готового результата.
 
 В работе сочетаю современные технологии, ИИ и собственный подход к решению задач. Для меня важно не просто выполнить заказ, а сделать действительно полезный и удобный продукт.
 
@@ -50,6 +50,7 @@
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 <br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/vibe_coding-black?style=for-the-badge" alt="Vibe coding" />
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
 
@@ -60,9 +61,6 @@
 ## 📬 Связаться со мной
 
 Открыт к задачам:
-
-- **Telegram:** [@fedyashev_ag](https://t.me/fedyashev_ag)
-- **Почта:** fedyashev.ag@ya.ru
 
 [![Telegram](https://img.shields.io/badge/Telegram-написать-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fedyashev_ag)
 [![Email](https://img.shields.io/badge/Email-написать-EA4335?style=flat-square&logo=minutemailer&logoColor=white)](mailto:fedyashev.ag@ya.ru)
