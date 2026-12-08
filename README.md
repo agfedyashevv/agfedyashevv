@@ -62,8 +62,8 @@
 
 Открыт к задачам:
 
-[![Telegram](https://img.shields.io/badge/Telegram-написать-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fedyashev_ag)
-[![Email](https://img.shields.io/badge/Email-написать-EA4335?style=flat-square&logo=minutemailer&logoColor=white)](mailto:fedyashev.ag@ya.ru)
+[![Telegram](https://img.shields.io/badge/Telegram-написать-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/fedyashev_ag)
+[![Email](https://img.shields.io/badge/Email-написать-EA4335?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:fedyashev.ag@ya.ru)
 
 <div align="center">
 
