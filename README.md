@@ -34,7 +34,7 @@
 | Проект | Задача, которую решает | Ссылка |
 | --- | --- | --- |
 | **Трекер проектов и финансов** | Веб-приложение для команды: заказчики, этапы, задачи, платежи по этапам, права доступа | [Сайт](https://tracker-production-7fecbf5e.up.railway.app/home) · [GitHub](https://github.com/agfedyashevv/tracker) |
-| **Трекер проектов и финансов** | Приложение для macOS: Учёт заказов, отработанного времени и денег| — |
+| **Трекер проектов и финансов** | Приложение для macOS: Учёт заказов, отработанного времени и денег| [1](https://github.com/agfedyashevv/agfedyashevv/blob/main/images/fr_сводка.png) · [2](https://github.com/agfedyashevv/agfedyashevv/blob/main/images/fr_поток.png) · [3](https://github.com/agfedyashevv/agfedyashevv/blob/main/images/fr_заказы.png) · [4](https://github.com/agfedyashevv/agfedyashevv/blob/main/images/fr_новый_платеж.png) · [5](https://github.com/agfedyashevv/agfedyashevv/blob/main/images/fr_аналитика.png)  |
 | **Трекер времени** | Приложение для macOS: учёт времени по задачам и проектам | — |
 | **Тренажёр английских слов** | 1000 слов по 18 категориям: тренировка, статистика, выученное и сложное. Работает в браузере без сервера | [Сайт](https://learning-english-words.pages.dev) · [GitHub](https://github.com/agfedyashevv/english-words)|
 | **ИИ VK-бот салона красоты** | Отвечает клиентам по базе знаний салона и складывает заявки в таблицу | — |
